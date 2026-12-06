@@ -8,7 +8,7 @@ export default function Hero() {
           </h1>
 
           <p className="mx-auto mb-8 max-w-xl text-lg leading-relaxed text-muted md:mx-0 md:text-xl">
-            CS @ Stevens · Building and evaluating LLM systems
+            CS @ Stevens
           </p>
 
           <div className="flex flex-col gap-3 sm:flex-row sm:justify-center sm:gap-4 md:justify-start">
