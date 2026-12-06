@@ -21,8 +21,10 @@ const experience = [
       },
       {
         role: 'Customer Service Associate',
+        org: 'The Home Depot (Old Bridge, NJ)',
         dates: 'Mar 2025 – Aug 2025',
-        description: 'Rehired for the supply chain role.',
+        description:
+          'Advised 30–40 customers per shift on product selection for home improvement projects and resolved service issues; used the store’s inventory lookup system to check stock and locate items, directing customers to the right aisle or department specialist.',
       },
     ],
   },
