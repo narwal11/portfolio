@@ -1,4 +1,3 @@
-import FadeIn from './FadeIn'
 import SectionHeading from './SectionHeading'
 
 const education = [
@@ -12,42 +11,38 @@ const education = [
   },
 ]
 
-const certifications = [
-  'Anthropic AI Certifications',
-  'AWS AI Engineer Certificate',
+const courses = [
+  'Claude 101 — Anthropic (Jun 2026)',
+  'AI Fluency: Framework & Foundations — Anthropic (Jun 2026)',
+  'Fundamentals of Machine Learning and Artificial Intelligence — AWS Skill Builder (Jul 2026)',
 ]
 
 export default function Education() {
   return (
-    <section id="education" className="px-6 py-20 md:px-8 md:py-28">
-      <div className="mx-auto max-w-3xl">
-        <FadeIn>
-          <SectionHeading title="Education & Certifications" />
-        </FadeIn>
+    <section id="education" className="px-6 py-12 md:px-8 md:py-16">
+      <div className="mx-auto max-w-4xl">
+        <SectionHeading title="Education & Courses" />
 
         <div className="space-y-4">
-          {education.map((item, index) => (
-            <FadeIn key={item.institution} delay={index * 75}>
-              <article className="rounded-lg border border-border bg-surface p-6 md:p-8">
-                <h3 className="mb-1 text-base font-bold text-text">
-                  {item.institution}
-                </h3>
-                <p className="text-muted">{item.detail}</p>
-              </article>
-            </FadeIn>
+          {education.map((item) => (
+            <article
+              key={item.institution}
+              className="rounded-lg border border-border bg-surface p-6 md:p-8"
+            >
+              <h3 className="mb-1 text-base font-bold text-text">{item.institution}</h3>
+              <p className="text-muted">{item.detail}</p>
+            </article>
           ))}
-        </div>
 
-        <FadeIn delay={150}>
-          <div className="mt-4 rounded-lg border border-border bg-surface p-6 md:p-8">
-            <h3 className="mb-4 text-base font-bold text-text">Certifications</h3>
+          <div className="rounded-lg border border-border bg-surface p-6 md:p-8">
+            <h3 className="mb-3 text-base font-bold text-text">Courses</h3>
             <ul className="space-y-2 text-muted">
-              {certifications.map((cert) => (
-                <li key={cert}>{cert}</li>
+              {courses.map((course) => (
+                <li key={course}>{course}</li>
               ))}
             </ul>
           </div>
-        </FadeIn>
+        </div>
       </div>
     </section>
   )
